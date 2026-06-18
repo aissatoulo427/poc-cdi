@@ -12,7 +12,7 @@ import jakarta.inject.Inject;
  * Metaphore du restaurant : le serveur ne cuisine pas lui-meme.
  *
  * Il a besoin d'un cuisinier, mais il ne va PAS le fabriquer (pas de
- * "new Cuisinier()"). C'est le restaurant — ici CDI — qui lui affecte un
+ * "new Cuisinier()"). C'est le restaurant - ici CDI - qui lui affecte un
  * cuisinier via @Inject.
  */
 @ApplicationScoped

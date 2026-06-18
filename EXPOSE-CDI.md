@@ -1,4 +1,4 @@
-# Support d'exposé CDI — schémas à dessiner au tableau
+# Support d'exposé CDI - schémas à dessiner au tableau
 
 Schémas simples (recopiables à la main) alignés sur le POC **restaurant**.
 Chaque schéma a sa phrase à dire à l'oral.
@@ -32,11 +32,11 @@ Chaque schéma a sa phrase à dire à l'oral.
 
 **À dire :** *« Le conteneur CDI est le cœur du système. Il crée automatiquement les
 beans selon leur scope, et les injecte dans les classes qui les demandent avec `@Inject`.
-Le serveur ne fabrique pas son cuisinier — il le demande, CDI le fournit. »*
+Le serveur ne fabrique pas son cuisinier - il le demande, CDI le fournit. »*
 
 ---
 
-## 2. Injection (@Inject) — la chaîne du restaurant
+## 2. Injection (@Inject) - la chaîne du restaurant
 
 ```
    Client (la requête HTTP)
@@ -54,7 +54,7 @@ sur le cuisinier. Dans le code, personne n'écrit `new` : CDI fournit chaque mai
 
 ---
 
-## 3. Les scopes (portées) — durée de vie
+## 3. Les scopes (portées) - durée de vie
 
 ### @RequestScoped → la Commande (1 requête = 1 objet)
 
@@ -118,7 +118,7 @@ le monde. »*
 
 ---
 
-## 5. Qualifiers (@Qualifier) — choisir parmi plusieurs
+## 5. Qualifiers (@Qualifier) - choisir parmi plusieurs
 
 ```
               +---------- Chef (interface) ----------+
@@ -131,11 +131,11 @@ le monde. »*
 ```
 
 **À dire :** *« Deux chefs, même métier (`Chef`). Sans qualifier, CDI ne saurait pas
-lequel injecter — il y aurait ambiguïté. `@Italien` / `@Japonais` lèvent le doute. »*
+lequel injecter - il y aurait ambiguïté. `@Italien` / `@Japonais` lèvent le doute. »*
 
 ---
 
-## 6. Événements (@Observes) — découplage
+## 6. Événements (@Observes) - découplage
 
 ```
    Serveur                              Cuisine

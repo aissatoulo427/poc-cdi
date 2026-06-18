@@ -1,4 +1,4 @@
-# POC CDI — Contexts and Dependency Injection
+# POC CDI - Contexts and Dependency Injection
 
 Démonstration pratique des concepts de **CDI** (Jakarta EE) à travers une métaphore
 filée : **le restaurant** 🍽️. Chaque concept est exposé par une URL appelée dans le
@@ -53,7 +53,7 @@ http://localhost:8090/poc-cdi/api/hello-world
 
 ---
 
-## Concept 1 — Injection de base (`@Inject`)
+## Concept 1 - Injection de base (`@Inject`)
 
 **Annotation clé** : `@Inject`
 
@@ -63,14 +63,14 @@ appelle le serveur, qui appelle le cuisinier : une chaîne d'injection entièrem
 par CDI.
 
 **Message à dire** : *« Le client ne va pas en cuisine : on lui apporte son plat. Pareil
-dans le code, je déclare juste `@Inject` et CDI me fournit l'objet — c'est l'inversion
+dans le code, je déclare juste `@Inject` et CDI me fournit l'objet - c'est l'inversion
 de contrôle. »*
 
 Fichiers : `injection/Cuisinier.java`, `Serveur.java`, `InjectionResource.java`
 
 ---
 
-## Concept 2 — Scopes / portées
+## Concept 2 - Scopes / portées
 
 **Annotations clés** : `@ApplicationScoped`, `@SessionScoped`, `@RequestScoped`, `@Dependent`
 
@@ -94,7 +94,7 @@ Fichiers : `scopes/*.java`
 
 ---
 
-## Concept 3 — Qualifiers (`@Qualifier`)
+## Concept 3 - Qualifiers (`@Qualifier`)
 
 **Annotations clés** : `@Qualifier`, et les qualifiers personnalisés `@Italien`, `@Japonais`
 
@@ -116,7 +116,7 @@ Fichiers : `qualifiers/*.java`
 
 ---
 
-## Bonus — Producteurs (`@Produces`)
+## Bonus - Producteurs (`@Produces`)
 
 **Annotation clé** : `@Produces` (sur une méthode)
 
@@ -131,7 +131,7 @@ Fichiers : `producers/*.java`
 
 ---
 
-## Bonus — Événements (`@Observes`)
+## Bonus - Événements (`@Observes`)
 
 **Annotations clés** : `Event<T>` (émission), `@Observes` (réception)
 
